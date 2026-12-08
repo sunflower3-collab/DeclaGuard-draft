@@ -1,3 +1,5 @@
+> **This is an earlier draft and is no longer maintained.** The maintained version is https://github.com/sunflower3-collab/DeclaGuard
+
 # DeclaGuard
 
 **A declarative security-policy framework for protecting no-code swarms of LLM agents against prompt injection.**
